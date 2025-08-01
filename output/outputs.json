@@ -1,0 +1,34 @@
+[
+  {
+    "operation": "ScanByphone",
+    "field": "phone",
+    "value": "555-123-4567",
+    "timeMs": 1494,
+    "itemCount": 0,
+    "timestamp": "2025-06-16T06:04:24.176Z"
+  },
+  {
+    "operation": "ScanByname",
+    "field": "name",
+    "value": "Marilene Pereira",
+    "timeMs": 2739,
+    "itemCount": 0,
+    "timestamp": "2025-06-16T06:04:25.420Z"
+  },
+  {
+    "operation": "ScanByname",
+    "field": "name",
+    "value": "Marilene Pereira",
+    "timeMs": 1525,
+    "itemCount": 0,
+    "timestamp": "2025-06-16T06:59:05.936Z"
+  },
+  {
+    "operation": "ScanByphone",
+    "field": "phone",
+    "value": "9822637387",
+    "timeMs": 2796,
+    "itemCount": 1,
+    "timestamp": "2025-06-16T06:59:07.210Z"
+  }
+]

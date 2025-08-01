@@ -1,0 +1,51 @@
+[
+  {
+    "id": "user_001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "phone": "+1-555-0100",
+    "country": "USA"
+  },
+  {
+    "id": "user_002",
+    "name": "Mike Anderson",
+    "email": "mike.anderson@example.com",
+    "phone": "+1-555-0101",
+    "country": "USA"
+  },
+  {
+    "id": "user_003",
+    "name": "Sara Williams",
+    "email": "sara.williams@example.com",
+    "phone": "+1-555-0102",
+    "country": "USA"
+  },
+  {
+    "id": "user_004",
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "+1-555-0103",
+    "country": "Canada"
+  },
+  {
+    "id": "user_005",
+    "name": "Emma Brown",
+    "email": "emma.brown@example.com",
+    "phone": "+1-555-0104",
+    "country": "UK"
+  },
+  {
+    "id": "u1001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "9876543210",
+    "country": "India"
+  },
+  {
+    "id": "u1002",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "9876543210",
+    "country": "India"
+  }
+]
